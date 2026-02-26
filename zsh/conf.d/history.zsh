@@ -1,0 +1,6 @@
+# ~/.zsh/conf.d/history.zsh — Shell history settings
+
+HISTSIZE=10000
+SAVEHIST=10000
+setopt SHARE_HISTORY
+setopt HIST_IGNORE_DUPS
